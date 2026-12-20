@@ -41,7 +41,7 @@ const SCHEMA_BASE = {
   properties: {
     jaTitle: {
       type: "string",
-      description: `元記事の日本語訳タイトル。${PLAIN_TEXT_RULE}`,
+      description: `記事タイトルの日本語訳。${PLAIN_TEXT_RULE}`,
     },
     hnOverviewHtml: {
       type: "string",
